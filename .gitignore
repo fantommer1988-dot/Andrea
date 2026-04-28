@@ -1,0 +1,17 @@
+# Ignore everything by default; only project report files are tracked
+*
+
+# Allow .gitignore itself
+!.gitignore
+
+# Allow PREV_ANDREA.INI
+!PREV_ANDREA.INI
+
+# Allow HTML/prev_andrea folder content
+!HTML/
+HTML/*
+!HTML/prev_andrea/
+!HTML/prev_andrea/**
+
+# Always ignore backup snapshots
+**/_backup_*/
